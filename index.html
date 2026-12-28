@@ -5,6 +5,49 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pills</title>
   <style>
+    body{
+        background: url(pill.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+        min-height: 100vh;
+        margin: 0;
+        position: relative;
+    }
+    .blue-pill{
+        position: absolute;
+        top: 60%;
+        left: 63%;
+        height: 100px;
+        width: 200px;
+        border: 2px solid;
+        background: transparent;
+        cursor: pointer;
+
+    }
+
+    .red-pill{
+        position: absolute;
+        top: 50%;
+        right: 63%;
+        height: 100px;
+        width: 200px;
+        border: 2px solid;
+        background: transparent;
+        cursor: pointer;
+
+    }
+    .msg{
+        display: none;
+        font-family:'Times New Roman', Times, serif;
+        font-weight: 200;
+        
+    }
+    .blue-pill:hover .msg{
+        display: inline;
+    }
+    .red-pill:hover .msg{
+        display: inline;
+    }
 
   </style>
 
@@ -12,6 +55,13 @@
 
 
 <body>
+    <div class="blue-pill" >
+        <span class="msg">choose <br> MATHS <br> if you think you can finish questions before they finish you</span>
+    </div>
+
+    <div class="red-pill">
+        <span class="msg">choose <br>PHYSICS <br>if you wanna end up having dreams of einstein</span>
+    </div>
 
 
 </body>
