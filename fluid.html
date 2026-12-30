@@ -12,8 +12,11 @@
         font-family:'Times New Roman', Times, serif;
     }
     body{
-        background-image: url( );
+        background-image: url(fluid.jpg);
         background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -21,7 +24,7 @@
         padding: 20px;
     }
     .box{
-        background-color: rgb(235, 93, 93);
+        background-color: darkblue;
         width: 100%;
         max-width: 600px;
         border-radius: 20px;
@@ -89,12 +92,105 @@
     </div>
 
 <script>
+    
 
     const questions=[
         {
-            question: " ",
+            question: " Pressure exerted by a liquid at a certain depth depends upon:",
             answers: [
-                {text: " ", correct: false},
+                {text: "Shape of a Container ", correct: false},
+                {text: "Depth of the liquid ", correct: true },
+                {text: "Area of the Container ", correct:false },
+    
+            ]
+        },
+
+        {
+            question: "SI unit of viscosity is:  ",
+            answers: [
+                {text: "Pascal-second ", correct: true},
+                {text: "Newton ", correct:false },
+                {text: " Joule", correct: false },
+    
+            ]
+        },
+
+        {
+            question: "According to Archimedes' principle, the buoyant force is equal to: ",
+            answers: [
+                {text: "Weight of the object ", correct: false},
+                {text: "Weight of the displaced fluid ", correct:true },
+                {text: " Mass of the displaced fluid", correct: false},
+    
+            ]
+        },
+
+        {
+            question: " Equation of continuity is based on the conservation of.... ",
+            answers: [
+                {text: " Energy", correct: false},
+                {text: "Momentum ", correct:false },
+                {text: " Mass", correct: true},
+    
+            ]
+        },
+
+        {
+            question: "Viscosity of ideal is... ",
+            answers: [
+                {text: "Constant ", correct: false },
+                {text: " high", correct: false },
+                {text: "Zero ", correct: true},
+    
+            ]
+        },
+
+        {
+            question: "Irregular flow of fluid is.... ",
+            answers: [
+                {text: " turbulent", correct: true},
+                {text: "streamline ", correct: false},
+                {text: " non-constant", correct: false},
+    
+            ]
+        },
+
+        {
+            question: " Bernoulli equation was named after",
+            answers: [
+                {text: " Scientist", correct:true },
+                {text: "Man ", correct: true },
+                {text: " Bernoulli", correct: true},
+    
+            ]
+        },
+
+        {
+            question: "What is used to measure the flow rate of liquid through a tube ",
+            answers: [
+                {text: "venturi meter ", correct: true},
+                {text: "hydraulic scale ", correct: false},
+                {text: "vernier", correct: false },
+    
+            ]
+        },
+
+        {
+            question: " In streamline flow, the velocity of fluid particles at a given point",
+            answers: [
+                {text: "remains constant with time ", correct: true},
+                {text: " changes", correct: false},
+                {text: "increases with time ", correct: false },
+    
+            ]
+        },
+
+        {
+            question: "If velocity increases then the pressure ",
+            answers: [
+                {text: "also increases ", correct: false },
+                {text: "decreases ", correct: true},
+                {text: " remains constant ", correct: false},
     
             ]
         },
