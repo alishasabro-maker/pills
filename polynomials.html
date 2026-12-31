@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> </title>
+  <title>MATHS</title>
   <style>
     *{
         margin: 0;
@@ -91,15 +91,95 @@
 <script>
 
     const questions=[
-        {
-            question: " ",
-            answers: [
-                {text: " ", correct: false},
-    
-            ]
-        },
-       
 
+    {
+    question: "The process of dividing one polynomial by another is called:",
+    answers: [
+        {text: "Polynomial division", correct: true},
+        {text: "Polynomial factorization", correct: false},
+        {text: "Polynomial expansion", correct: false},
+    ]
+},
+
+{
+    question: "In polynomial division, the expression being divided is called:",
+    answers: [
+        {text: "Divisor", correct: false},
+        {text: "Dividend", correct: true},
+        {text: "Quotient", correct: false},
+    ]
+},
+{
+    question: "The result obtained after polynomial division is called:",
+    answers: [
+        {text: "Quotient", correct: true},
+        {text: "Divisor", correct: false},
+        {text: "Dividend", correct: false},
+    ]
+},
+
+{
+    question: "The remainder theorem states that when f(x) is divided by (x - a), the remainder is:",
+    answers: [
+        {text: "f(0)", correct: false},
+        {text: "f(a)", correct: true},
+        {text: "f(-a)", correct: false},
+    ]
+},
+
+{
+    question: "When a polynomial of degree 3 is divided by a polynomial of degree 1, the quotient has degree:",
+    answers: [
+        {text: "3", correct: false},
+        {text: "2", correct: true},
+        {text: "1", correct: false},
+    ]
+},
+
+{
+    question: "If f(x) = x² + 2x + 1, then f(-1) is:",
+    answers: [
+        {text: "1", correct: false},
+        {text: "0", correct: true},
+        {text: "-1", correct: false},
+    ]
+},
+
+{
+    question: "If the remainder is zero when a polynomial is divided by a linear polynomial, then the divisor is:",
+    answers: [
+        {text: "A factor of the polynomial", correct: true},
+        {text: "Always equal to the polynomial", correct: false},
+        {text: "Not related to the polynomial", correct: false},
+    ]
+},
+
+{
+    question: "The degree of the remainder in polynomial division must be:",
+    answers: [
+        {text: "Greater than the degree of the divisor", correct: false},
+        {text: "Equal to the degree of the divisor", correct: false},
+        {text: "Less than the degree of the divisor", correct: true},
+    ]
+},
+
+{
+    question: "When x³ - 8 is divided by (x - 2), the remainder is:",
+    answers: [
+        {text: "0", correct: true},
+        {text: "2", correct: false},
+        {text: "8", correct: false},
+    ]
+},
+
+{
+    question: "The division algorithm for polynomials is expressed as:",
+    answers: [
+        {text: "Dividend = Divisor × Quotient + Remainder", correct: true},
+        {text: "Dividend = Divisor + Quotient × Remainder", correct: false},
+        {text: "Dividend = Quotient - Divisor + Remainder", correct: false},
+    ]
+},
     ]
 
      const questionElement= document.getElementById("question");
