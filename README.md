@@ -1,7 +1,7 @@
 # Pills
-this website shows you two pills and ask you to choose of it [PHYSICS OR MATHS].
-then when you choose one, you will see topics related to that subject and click on any topic to know how much you know (vaow rythmm)
-in simple words you ca take a quiz on any topic you like, with a timer. and it the end you get your score and the time you took.
+this website shows you two pills and ask you to choose one of it [PHYSICS OR MATHS].
+when you choose one, you will see topics related to that subject and click on any topic to know how much you know (vaow rythmm)
+in simple words you can take a quiz on any topic you like, with a timer. and in the end, you get your score and the time you took.
 
 <img width="642" height="424" alt="pil" src="https://github.com/user-attachments/assets/bed7c620-e8be-478b-aabc-d98d5ca228db" />
 
